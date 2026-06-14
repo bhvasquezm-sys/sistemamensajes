@@ -1,5 +1,5 @@
 # SistemaMensajes
-abc1234
+
 Proyecto Java Maven creado en NetBeans 29 para practicar control de versiones con Git.
 
 ## Funcionalidades principales
